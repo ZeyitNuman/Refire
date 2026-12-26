@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose ilk kareyi çizene kadar gri yerine kendi arka planımız görünsün. -->
+    <style name="Theme.Refire" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/refire_background</item>
+    </style>
+</resources>

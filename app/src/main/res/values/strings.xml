@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Refire</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+
+    <string-array name="days">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <string-array name="days_short">
+        <item>Mo</item>
+        <item>Tu</item>
+        <item>We</item>
+        <item>Th</item>
+        <item>Fr</item>
+        <item>Sa</item>
+        <item>Su</item>
+    </string-array>
+    <string name="every_day">Every day</string>
+    <string name="weekdays">Weekdays</string>
+    <string name="weekend">Weekend</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_hours_short">%1$d h</string>
+    <string name="duration_both_short">%1$d h %2$d min</string>
+    <string name="duration_both">%1$d h %2$d min</string>
+    <plurals name="times">
+        <item quantity="one">%1$d time</item>
+        <item quantity="other">%1$d times</item>
+    </plurals>
+
+    <!-- Alt menü -->
+    <string name="tab_focus">Focus</string>
+    <string name="tab_plan">Plan</string>
+    <string name="tab_motivation">Motivation</string>
+
+    <!-- Karşılama -->
+    <string name="welcome_message">Relight your inner fire. When you get distracted, Refire brings you back to work.</string>
+    <string name="welcome_question">When Do You Work?</string>
+    <string name="template_own">It varies, I’ll start it myself</string>
+    <string name="template_own_detail">Sit down to work, tap once, focus</string>
+    <string name="template_evening">In the evenings</string>
+    <string name="template_evening_detail">Weekdays 19:00 – 22:00, weekends free</string>
+    <string name="template_day">During school or work hours</string>
+    <string name="template_day_detail">Weekdays 09:00 – 17:00, weekends free</string>
+
+    <!-- Tanıtım turu -->
+    <string name="tour_start_title">Pick a time, light the fire</string>
+    <string name="tour_start_text">The apps you choose stay closed until you’re done. Work earns you breaks.</string>
+    <string name="tour_motivation_title">What fires you up?</string>
+    <string name="tour_motivation_text">Add a video, a picture or your own voice. It shows up when you open a closed app.</string>
+    <string name="tour_plan_title">Set it once</string>
+    <string name="tour_plan_text">Choose your hours and Focus starts on its own.</string>
+    <string name="tour_settings_title">Settings live here</string>
+    <string name="tour_settings_text">Apps to close, breaks, waiting time and your goal.</string>
+    <string name="tour_skip">Skip</string>
+    <string name="tour_next">Next</string>
+    <string name="tour_done">Let’s Go</string>
+    <string name="tour_step">Step %1$d of %2$d</string>
+    <string name="tour_replay">Show the Tour</string>
+    <string name="tour_replay_detail">What’s where, in 20 seconds</string>
+
+    <!-- Dil -->
+    <string name="language_title">Language</string>
+    <string name="language_system">Same as phone</string>
+
+    <!-- Ana ekran -->
+    <string name="home_idle">Light Your Fire</string>
+    <string name="home_focus">Focus is on</string>
+    <string name="home_break">You’re on a break, enjoy it</string>
+    <string name="duration_question">How long will you work?</string>
+    <plurals name="duration_summary">
+        <item quantity="one">Ends %1$s · %2$d break</item>
+        <item quantity="other">Ends %1$s · %2$d breaks</item>
+    </plurals>
+    <string name="duration_summary_none">Ends %1$s · no breaks</string>
+    <string name="focus_start">Start Focus</string>
+    <string name="focus_extend">Add 1 Hour</string>
+    <string name="focus_stop">End Focus</string>
+    <string name="extend_undo">%1$d h added · Undo</string>
+    <string name="apps_open_until">Apps are open until %1$s.</string>
+    <string name="take_break">Take a Break (%1$d min)</string>
+    <string name="break_ready">You’ve earned a break</string>
+    <string name="break_at">Next break: %1$s</string>
+    <string name="end_break">End Break</string>
+    <string name="stat_returns">Got back</string>
+    <string name="row_apps">Apps to Close</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- Uygulama seçme -->
+    <string name="apps_none">No apps chosen yet</string>
+    <string name="apps_detail">Which apps should close during Focus?</string>
+
+    <!-- Mola düzeni -->
+    <string name="rhythm_title">Break Rhythm</string>
+    <string name="rhythm_explain">Work earns you breaks. Apps open during a break and close again when it ends. Below is a 3-hour Focus.</string>
+    <string name="rhythm_detail">%1$d min Focus, %2$d min break</string>
+    <string name="rhythm_pomodoro">Pomodoro</string>
+    <string name="rhythm_deep">Deep Focus</string>
+    <string name="rhythm_long">Long Focus</string>
+    <string name="rhythm_none">No Breaks</string>
+    <string name="rhythm_none_detail">No breaks until Focus ends</string>
+    <string name="rhythm_test">Test</string>
+    <string name="rhythm_test_note">Only in the test version: try breaks without the wait.</string>
+    <string name="rhythm_change">Change Break Rhythm</string>
+    <string name="rhythm_shared">This rhythm applies both when you start Focus yourself and during your planned hours.</string>
+    <string name="legend_focus">Focus</string>
+    <string name="legend_break">Break</string>
+
+    <!-- Bekleme süresi -->
+    <string name="wait_title">Waiting Time</string>
+    <string name="wait_question">How Long Will You Wait?</string>
+    <string name="wait_explain">When you open a closed app or want to end Focus early, your motivation plays and you wait a little before deciding. The pause gives the urge time to pass.</string>
+    <string name="wait_advice">You know yourself best. If one minute feels easy, make it longer.</string>
+    <string name="wait_note">If your video is longer than this, you wait until it ends. Each time you go into a closed app, the wait grows by %1$d seconds until the end of the day. Shortening the time during Focus also takes a wait.</string>
+    <string name="wait_minutes">%1$d min</string>
+    <string name="wait_row">At least %1$d min</string>
+    <string-array name="wait_levels">
+        <item>Light. A short pause.</item>
+        <item>Medium. Time to think.</item>
+        <item>Strict. Giving in gets harder.</item>
+        <item>Very strict. Only if you really must.</item>
+    </string-array>
+
+    <!-- Motivasyon videoları ve resimleri -->
+    <string name="motivation_title">Your Motivation</string>
+    <string name="motivation_first">Add Your First Motivation</string>
+    <string name="motivation_first_detail">When you get distracted, be met by a video, a picture or your own voice that gets you moving.</string>
+    <string name="motivation_empty">When you get distracted, the videos, pictures and voice recordings you add here will show up.</string>
+    <plurals name="motivation_count_videos">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d videos</item>
+    </plurals>
+    <plurals name="motivation_count_images">
+        <item quantity="one">%1$d picture</item>
+        <item quantity="other">%1$d pictures</item>
+    </plurals>
+    <plurals name="motivation_count_voices">
+        <item quantity="one">%1$d recording</item>
+        <item quantity="other">%1$d recordings</item>
+    </plurals>
+    <string name="motivation_detail">%1$s. Hold and drag to change the order.</string>
+    <string name="motivation_detail_one">%1$s. Add more and they’ll take turns.</string>
+    <string name="motivation_add">Add Video or Picture</string>
+    <string name="motivation_adding">Adding…</string>
+    <string name="motivation_error">Some couldn’t be added. The file may be damaged or your phone may be full.</string>
+    <string name="motivation_tip_title">Where do I find videos?</string>
+    <string name="motivation_tip">Any video on your phone works; the strongest is one you film yourself. If another app lets you download a video you like, save it to your phone and add it here.</string>
+    <string name="motivation_kept">What you add is kept inside Refire. It stays here even if you delete it from your gallery.</string>
+    <string name="motivation_kind_video">Video</string>
+    <string name="motivation_kind_image">Picture</string>
+    <string name="motivation_kind_voice">Recording</string>
+    <string name="motivation_voice">Recording %1$d</string>
+    <string name="motivation_video">Video %1$d</string>
+    <string name="motivation_picture">Picture %1$d</string>
+    <string name="motivation_image">Your motivation picture</string>
+    <string name="motivation_next">Up next</string>
+    <string name="motivation_delete">%1$s: delete</string>
+    <string name="motivation_up">Move up</string>
+    <string name="motivation_down">Move down</string>
+
+    <!-- Haftalık plan -->
+    <string name="plan_empty">Pick your hours and Focus starts on its own.</string>
+    <string name="plan_now">You’re in your planned hours</string>
+    <string name="plan_next">Next: %1$s %2$s</string>
+    <string name="block_new">Add Hours</string>
+    <string name="block_edit">Edit Hours</string>
+    <string name="block_delete">Delete These Hours</string>
+    <string name="block_switch">%1$s %2$s: on or off</string>
+    <string name="block_next_day">Ends the next day</string>
+    <string name="block_start">Start</string>
+    <string name="block_end">End</string>
+    <string name="block_days">Which Days?</string>
+    <plurals name="block_summary">
+        <item quantity="one">%1$s in total · %2$s · %3$d break</item>
+        <item quantity="other">%1$s in total · %2$s · %3$d breaks</item>
+    </plurals>
+    <string name="block_summary_none">%1$s in total · no breaks</string>
+    <string name="wheel_hour">%1$s hour</string>
+    <string name="wheel_minute">%1$s minute</string>
+    <string name="autostart_title">Keep working after your phone restarts</string>
+    <string name="autostart_detail">Allow “Autostart”. Without it, blocking stops when your phone restarts.</string>
+    <string name="autostart_missed_title">Your Phone Didn’t Start Refire</string>
+    <string name="autostart_missed_detail">Blocking stayed off after the restart. Allow “Autostart” or background activity for Refire.</string>
+    <string name="autostart_open">Allow</string>
+    <string name="autostart_done">Done</string>
+
+    <!-- İzinler -->
+    <string name="permission_usage">Let Refire See Which App You Open</string>
+    <string name="permission_usage_detail">Step 1 of 2. This is the only way Refire can tell that you opened an app like Instagram. It can’t see what’s on your screen. It has no internet permission, so it can’t send anything out.</string>
+    <string name="permission_overlay">Let Refire Show the Block Screen</string>
+    <string name="permission_overlay_detail">Step 2 of 2. This lets your motivation video or picture come up when you get distracted.</string>
+    <string name="permission_warning">Only you can turn this on. Pick Refire from the list, allow it and come back. Your phone may show a warning; it appears for every app that asks for this permission.</string>
+    <string name="permission_grant">Open Permission Page</string>
+    <string name="permission_done">You’re Ready</string>
+    <string name="permission_done_detail">Refire can protect you now.</string>
+    <string name="permission_continue">Continue</string>
+    <string name="blocked_title">Your Phone Stopped the Block Screen</string>
+    <string name="blocked_detail">Some phones need one more permission. On the page that opens, allow “Display pop-up windows while running in the background”.</string>
+
+    <!-- Kilit -->
+    <string name="lock_title">Are you sure?</string>
+    <string name="lock_message">You’re in Focus right now. Stop and look first, then decide.</string>
+    <string name="lock_keep">Stay in Focus</string>
+    <string name="lock_wait">You can decide in %1$d:%2$02d</string>
+    <string name="lock_break">I’m sure, go on</string>
+
+    <!-- Bildirim -->
+    <string name="channel_name">Focus status</string>
+    <string name="notification_ready">Refire is ready</string>
+    <string name="notification_focus">Focus is on 🔥</string>
+    <string name="notification_focus_left">%1$s left</string>
+    <string name="notification_break">You’re on a break ☕</string>
+    <string name="notification_break_left">%1$s left</string>
+    <string name="notification_next">Next Focus: %1$s %2$s</string>
+    <string name="channel_break">End of break</string>
+    <string name="break_ending">Break ends in %1$d</string>
+    <string name="break_ended">Break’s over</string>
+    <string name="break_ended_detail">Let’s pick up where you left off 🔥</string>
+    <string name="channel_streak">Streak reminder</string>
+    <string name="streak_reminder">Keep your %1$d-day streak going 🔥</string>
+    <string name="streak_reminder_detail">%1$d min today is enough.</string>
+
+    <!-- Engel ekranı -->
+    <string name="block_message">You set this time aside for yourself.</string>
+    <string name="break_over">Break’s over. Pick up where you left off.</string>
+    <string name="back_to_work">Back to Work</string>
+    <string name="enter_wait">You can still go in after %1$d:%2$02d</string>
+    <string name="enter_anyway">Go in anyway (%1$d min)</string>
+
+    <!-- Arkadaş kilidi -->
+    <string name="friend_title">Friend Lock</string>
+    <string name="friend_explain">During Focus, ending early, loosening a rule or entering a closed app needs your friend’s code. The waiting time still runs; the code is asked after it.</string>
+    <string name="friend_how">Hand your phone to someone you trust. Let them set a code and not tell you.</string>
+    <string name="friend_code">Code (at least %1$d digits)</string>
+    <string name="friend_code_again">Repeat code</string>
+    <string name="friend_mismatch">The two codes don’t match.</string>
+    <string name="friend_turn_on">Turn On Lock</string>
+    <string name="friend_on">Your friend lock is on</string>
+    <string name="friend_on_detail">Turning it off also needs your friend’s code.</string>
+    <string name="friend_turn_off">Turn Off Lock</string>
+    <string name="friend_forgot">Apps you don’t close, like calls and messages, always work. If the code is forgotten, the only way out is to clear Refire’s data in your phone’s settings; that also deletes your plan and motivation.</string>
+    <string name="friend_ask">Your friend’s code</string>
+    <string name="friend_wrong">Wrong code.</string>
+    <string name="friend_retry">Try again in %1$d s</string>
+    <string name="friend_confirm">Confirm</string>
+    <string name="row_on">On</string>
+    <string name="row_off">Off</string>
+
+    <!-- Seri -->
+    <string name="stat_streak">Streak</string>
+    <plurals name="days_count">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="streak_now">
+        <item quantity="one">Streak: %1$d day</item>
+        <item quantity="other">Streak: %1$d days</item>
+    </plurals>
+    <plurals name="matches">
+        <item quantity="one">%1$d match</item>
+        <item quantity="other">%1$d matches</item>
+    </plurals>
+    <plurals name="streak_week">
+        <item quantity="one">%1$d day done this week</item>
+        <item quantity="other">%1$d days done this week</item>
+    </plurals>
+    <string name="streak_explain">%1$d min of Focus a day grows your streak. A match saves a day you miss. You earn one every %2$d days.</string>
+
+    <!-- Ses kaydı -->
+    <string name="voice_title">Record Your Voice</string>
+    <string name="voice_explain">Tell yourself something: why you work, what you deserve. You’ll hear it when you get distracted.</string>
+    <string name="voice_start">Tap to record</string>
+    <string name="voice_stop">Tap to finish</string>
+    <string name="voice_ready">Your recording is ready</string>
+    <string name="voice_record">Start recording</string>
+    <string name="voice_end">Stop recording</string>
+    <string name="voice_listen">Listen</string>
+    <string name="voice_pause">Stop</string>
+    <string name="voice_save">Add to List</string>
+    <string name="voice_again">Record Again</string>
+    <string name="voice_no_permission">Recording needs microphone access. You can also allow it in your phone’s settings.</string>
+    <string name="voice_failed">Nothing was recorded. Speak a little longer and try again.</string>
+    <string name="voice_limit">Up to %1$d min</string>
+    <string name="voice_playing">Your own voice</string>
+
+    <!-- Hedef ve söz -->
+    <string name="goal_title">Your Goal and Promise</string>
+    <string name="goal_explain">Your goal shows up when you open a closed app.</string>
+    <string name="goal_question">What’s Your Goal?</string>
+    <string name="goal_name">For example: finals, my first job, my book</string>
+    <string name="goal_pick_date">Pick a Date (optional)</string>
+    <string name="goal_no_date">Remove date</string>
+    <string name="goal_date_ok">OK</string>
+    <string name="goal_today">Today is the big day</string>
+    <plurals name="goal_days_left">
+        <item quantity="one">%1$d day left</item>
+        <item quantity="other">%1$d days left</item>
+    </plurals>
+    <string name="goal_none">Not written yet</string>
+    <string name="goal_invite">When you get distracted, we’ll remind you of it and the days left.</string>
+    <string name="goal_write">Write My Goal</string>
+    <string name="goal_not_now">Not now</string>
+    <string name="promise_title">A Promise to Yourself</string>
+    <string name="promise_explain">Shows up only when you want to quit Focus halfway.</string>
+    <string name="promise_label">I promise myself…</string>
+    <string name="promise_reminder">You made yourself a promise:</string>
+    <string name="promise_quote">“%1$s”</string>
+
+    <!-- Focus sonu -->
+    <string name="channel_session">Focus result</string>
+    <string name="session_done">Focus Complete</string>
+    <string name="session_early">You Ended Focus Early</string>
+    <string name="session_notification">You focused for %1$d min. See how it went.</string>
+    <string name="session_close">OK</string>
+    <string name="escapes_none">You never even tried to open a closed app.</string>
+    <plurals name="escapes_all">
+        <item quantity="one">You tried to escape once, and you held on.</item>
+        <item quantity="other">You tried to escape %1$d times and held on every time.</item>
+    </plurals>
+    <plurals name="escapes_some">
+        <item quantity="one">You tried to escape once and held on %2$d times.</item>
+        <item quantity="other">You tried to escape %1$d times and held on %2$d of them.</item>
+    </plurals>
+    <plurals name="escapes_lost">
+        <item quantity="one">You tried to escape once. You can hold on next time.</item>
+        <item quantity="other">You tried to escape %1$d times. You can hold on next time.</item>
+    </plurals>
+    <string name="success_title">Victory Video</string>
+    <string name="success_explain">Tell yourself how you feel right now. The next time you try to escape, this video will show up. Up to %1$d seconds.</string>
+    <string name="success_record">Record Video</string>
+    <string name="success_added">Added. It will show up the next time you try to escape.</string>
+    <string name="success_failed">No video was saved. Check that your camera works and your phone has space, then try again.</string>
+    <string name="success_playing">You filmed this the day you made it</string>
+
+    <!-- Haftalık karne ve seviyeler -->
+    <string name="report_title">Weekly Report</string>
+    <string name="report_this_week">This Week</string>
+    <string name="report_first">No record from last week. Comparison starts next week.</string>
+    <string name="report_same">Same as last week up to this day.</string>
+    <string name="report_ahead">%1$s more than last week up to this day.</string>
+    <string name="report_behind">%1$s less than last week up to this day.</string>
+    <string name="report_day">%1$s: %2$s</string>
+    <string name="level_new">New level: %1$s</string>
+    <string name="level_left">%2$s to %1$s</string>
+    <string name="level_current">You are here</string>
+    <string name="level_done">Earned</string>
+    <string name="level_wait">%1$s to go</string>
+    <string-array name="levels">
+        <item>Spark</item>
+        <item>Ember</item>
+        <item>Flame</item>
+        <item>Blaze</item>
+        <item>Volcano</item>
+        <item>Sun</item>
+    </string-array>
+
+    <!-- Kırpma -->
+    <string name="trim_title">Trim Video</string>
+    <string name="trim_logo_title">Cut the Logo at the End?</string>
+    <string name="trim_slider">Start and end of the video</string>
+    <string name="trim_length">%1$s s</string>
+    <string name="trim_cut">Trim</string>
+    <string name="trim_keep">Keep As Is</string>
+    <string name="trim_failed">This video couldn’t be trimmed. You can use it as it is.</string>
+    <string name="trim_button">%1$s: trim</string>
+    <string name="trim_logo_found">Logo at the end</string>
+
+    <!-- Ünlü sözler: "söz|yazar, eser". İngilizce yazılanlar aslından, Yunanca ve Çince olanlar telifi bitmiş
+         çevirilerden (Long, Higginson, Legge); Latince, İtalyanca ve Türkçe olanlar bizim çevirimiz. -->
+    <string name="quotes_title">Words That Ignite</string>
+    <string name="quotes_detail">On the home screen, the block screen and after Focus</string>
+    <string-array name="quotes_home">
+        <item>The blazing fire makes flame and brightness out of everything that is thrown into it.|Marcus Aurelius, Meditations</item>
+        <item>You will walk alone the road you hold to be right.|Tevfik Fikret, Haluk’s Notebook</item>
+        <item>Whoever has begun has half the deed done. Dare to be wise. Begin!|Horace, Epistles</item>
+        <item>One must still have chaos in one, to give birth to a dancing star.|Nietzsche, Thus Spake Zarathustra</item>
+        <item>Those who truly live, live by their resolve and their hope.|Mehmet Âkif Ersoy, Safahat</item>
+        <item>To strive, to seek, to find, and not to yield.|Tennyson, Ulysses</item>
+        <item>No wind is fair to one who does not know which harbor to make for.|Seneca, Moral Letters</item>
+        <item>Our doubts are traitors, and make us lose the good we oft might win by fearing to attempt.|Shakespeare, Measure for Measure</item>
+        <item>Only that day dawns to which we are awake.|Thoreau, Walden</item>
+        <item>If you would be a good reader, read; if a writer, write.|Epictetus, Discourses</item>
+        <item>Courage withers without an opponent.|Seneca, On Providence</item>
+        <item>Nothing great was ever achieved without enthusiasm.|Emerson, Circles</item>
+        <item>If a thing is difficult for you, do not think that it is impossible for man.|Marcus Aurelius, Meditations</item>
+    </string-array>
+    <string-array name="quotes_block">
+        <item>You there, lying bewildered with your arms folded, get up!|Mehmet Âkif Ersoy, Safahat</item>
+        <item>Do not yield to misfortune; go forward against it, all the bolder.|Virgil, Aeneid</item>
+        <item>It is not because things are hard that we do not dare; they are hard because we do not dare.|Seneca, Moral Letters</item>
+        <item>Now is the combat, now the Olympiad comes on, nor can it be put off.|Epictetus, Enchiridion</item>
+        <item>You were not made to live like brutes.|Dante, The Divine Comedy</item>
+        <item>While we put things off, life runs past.|Seneca, Moral Letters</item>
+        <item>How long, then, will you delay to demand of yourself the noblest improvements?|Epictetus, Enchiridion</item>
+        <item>To be everywhere is to be nowhere.|Seneca, Moral Letters</item>
+        <item>No one comes to fame lying on feathers.|Dante, The Divine Comedy</item>
+        <item>No longer talk about the kind of man that a good man ought to be, but be such.|Marcus Aurelius, Meditations</item>
+        <item>It is not that we have little time, but that we waste much of it.|Seneca, On the Shortness of Life</item>
+        <item>He who overcomes others is strong; he who overcomes himself is mighty.|Laozi, Tao Te Ching</item>
+        <item>Dost thou love life? Then do not squander time, for that’s the stuff life is made of.|Benjamin Franklin, The Way to Wealth</item>
+        <item>If but one basket of earth is wanting to finish the mound, and I stop, the stopping is my own.|Confucius, Analects</item>
+        <item>Everything else belongs to others; only time is ours.|Seneca, Moral Letters</item>
+    </string-array>
+    <string-array name="quotes_done">
+        <item>Fire tests gold; hardship tests the strong.|Seneca, On Providence</item>
+        <item>They can, because they believe they can.|Virgil, Aeneid</item>
+        <item>He who overcomes others is strong; he who overcomes himself is mighty.|Laozi, Tao Te Ching</item>
+        <item>Nothing great is produced suddenly.|Epictetus, Discourses</item>
+        <item>That which is an obstacle on the road helps us on this road.|Marcus Aurelius, Meditations</item>
+    </string-array>
+    <string name="length_timer">Timer</string>
+    <string name="length_unlimited">No Limit</string>
+    <string name="length_date">Until Date</string>
+    <string name="unlimited_title">Until You Stop</string>
+    <string name="unlimited_detail">Closed day and night, no breaks. Your report counts up to %1$d hours a day.</string>
+    <string name="date_question">Until When?</string>
+    <string name="date_row">Opens on</string>
+    <string name="until_stop">On until you stop it</string>
+    <string name="until_date">Apps open on %1$s</string>
+    <string name="make_unlimited">Remove the time limit</string>
+    <string name="undo">Undo</string>
+</resources>

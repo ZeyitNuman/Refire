@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.iml
+*.jks
+*.keystore
+captures/
+.DS_Store
+*.apk
+*.aab
+# Testçilerin adları ve yorumları herkese açık olmasın.
+magaza/test-kullanicilari.md
+# Yalnızca bizim için: iş fikirleri ve Google'a verilecek cevaplar.
+ozel/
+magaza/google-formlari.md

@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Refire</string>
+    <string name="back">Geri</string>
+    <string name="save">Kaydet</string>
+
+    <string-array name="days">
+        <item>Pazartesi</item>
+        <item>Salı</item>
+        <item>Çarşamba</item>
+        <item>Perşembe</item>
+        <item>Cuma</item>
+        <item>Cumartesi</item>
+        <item>Pazar</item>
+    </string-array>
+    <string-array name="days_short">
+        <item>Pt</item>
+        <item>Sa</item>
+        <item>Ça</item>
+        <item>Pe</item>
+        <item>Cu</item>
+        <item>Ct</item>
+        <item>Pz</item>
+    </string-array>
+    <string name="every_day">Her gün</string>
+    <string name="weekdays">Hafta içi</string>
+    <string name="weekend">Hafta sonu</string>
+    <string name="today">Bugün</string>
+    <string name="duration_minutes">%1$d dk</string>
+    <string name="duration_hours">%1$d saat</string>
+    <string name="duration_hours_short">%1$d sa</string>
+    <string name="duration_both_short">%1$d sa %2$d dk</string>
+    <string name="duration_both">%1$d saat %2$d dk</string>
+    <plurals name="times">
+        <item quantity="other">%1$d kez</item>
+    </plurals>
+
+    <!-- Alt menü -->
+    <string name="tab_focus">Focus</string>
+    <string name="tab_plan">Plan</string>
+    <string name="tab_motivation">Motivasyon</string>
+
+    <!-- Karşılama -->
+    <string name="welcome_message">İçindeki ateşi yeniden yak. Dikkatin dağıldığında Refire seni işine döndürür.</string>
+    <string name="welcome_question">Ne Zaman Çalışıyorsun?</string>
+    <string name="template_own">Belli olmuyor, ben başlatırım</string>
+    <string name="template_own_detail">Çalışmaya oturunca tek dokunuşla Focus</string>
+    <string name="template_evening">Akşamları</string>
+    <string name="template_evening_detail">Hafta içi 19.00 – 22.00, hafta sonu serbest</string>
+    <string name="template_day">Okul veya iş saatlerinde</string>
+    <string name="template_day_detail">Hafta içi 09.00 – 17.00, hafta sonu serbest</string>
+
+    <!-- Ana ekran -->
+    <string name="home_idle">Ateşini Yak</string>
+    <string name="home_focus">Focus sürüyor</string>
+    <string name="home_break">Moladasın, keyfini çıkar</string>
+    <string name="duration_question">Ne kadar çalışacaksın?</string>
+    <plurals name="duration_summary">
+        <item quantity="other">Bitiş %1$s · %2$d mola hakkı</item>
+    </plurals>
+    <string name="duration_summary_none">Bitiş %1$s · mola yok</string>
+    <string name="focus_start">Focus’u Başlat</string>
+    <string name="focus_extend">1 Saat Ekle</string>
+    <string name="focus_stop">Focus’u Bitir</string>
+    <string name="apps_open_until">Uygulamalar %1$s saatine kadar açık.</string>
+    <string name="take_break">Molaya Çık (%1$d dk)</string>
+    <string name="break_at">Sıradaki mola: %1$s</string>
+    <string name="end_break">Molayı Bitir</string>
+    <string name="stat_returns">İşine dönüş</string>
+    <string name="row_apps">Kapanacak Uygulamalar</string>
+
+    <!-- Uygulama seçme -->
+    <string name="apps_none">Henüz uygulama seçmedin</string>
+    <string name="apps_detail">Focus sırasında hangileri kapansın?</string>
+
+    <!-- Mola düzeni -->
+    <string name="rhythm_title">Mola Düzeni</string>
+    <string name="rhythm_explain">Çalıştıkça mola hakkı kazanırsın. Molada uygulamalar açılır, süre bitince yeniden kapanır. Aşağıda 3 saatlik bir Focus görünüyor.</string>
+    <string name="rhythm_detail">%1$d dk Focus, %2$d dk mola</string>
+    <string name="rhythm_pomodoro">Pomodoro</string>
+    <string name="rhythm_deep">Derin Focus</string>
+    <string name="rhythm_long">Uzun Focus</string>
+    <string name="rhythm_none">Molasız</string>
+    <string name="rhythm_none_detail">Focus bitene kadar mola yok</string>
+    <string name="rhythm_test">Test</string>
+    <string name="rhythm_test_note">Yalnızca deneme sürümünde: molayı beklemeden test etmek için.</string>
+    <string name="rhythm_change">Mola Düzenini Değiştir</string>
+    <string name="rhythm_shared">Bu düzen hem buradan başlattığın Focus’ta hem de planındaki saatlerde geçerli.</string>
+
+    <!-- Bekleme süresi -->
+    <string name="wait_title">Bekleme Süresi</string>
+    <string name="wait_question">Ne Kadar Bekleyeceksin?</string>
+    <string name="wait_explain">Focus sırasında kapalı bir uygulamayı açarsan ya da Focus’u erken bitirmek istersen, karar vermeden önce motivasyonun oynar ve bir süre beklersin. Bu duraklama, isteğin geçmesine zaman tanır.</string>
+    <string name="wait_advice">Kendini sen tanırsın. Bir dakika sana kolay geliyorsa süreyi uzat.</string>
+    <string name="wait_note">Videon bu süreden uzunsa video bitene kadar beklersin. Kapalı bir uygulamaya her girişin, o günkü beklemeni %1$d saniye uzatır. Süreyi kısaltmak da Focus sırasında bekleme ister.</string>
+    <string name="wait_minutes">%1$d dakika</string>
+    <string name="wait_row">En az %1$d dk</string>
+    <string-array name="wait_levels">
+        <item>Hafif. Kısa bir duraklama.</item>
+        <item>Orta. Düşünmeye vakit kalır.</item>
+        <item>Sıkı. Vazgeçmek zorlaşır.</item>
+        <item>Çok sıkı. Ancak gerçekten gerekiyorsa.</item>
+    </string-array>
+    <string name="legend_focus">Focus</string>
+    <string name="legend_break">Mola</string>
+
+    <!-- Motivasyon videoları ve resimleri -->
+    <string name="motivation_title">Motivasyonların</string>
+    <string name="motivation_first">İlk Motivasyonunu Ekle</string>
+    <string name="motivation_first_detail">Dikkatin dağıldığında karşına seni harekete geçiren bir video, resim veya kendi sesin çıksın.</string>
+    <string name="motivation_empty">Dikkatin dağıldığında karşına burada seçtiğin videolar, resimler ve ses kayıtların çıkar.</string>
+    <plurals name="motivation_count_videos">
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="motivation_count_images">
+        <item quantity="other">%1$d resim</item>
+    </plurals>
+    <plurals name="motivation_count_voices">
+        <item quantity="other">%1$d ses kaydı</item>
+    </plurals>
+    <string name="motivation_detail">%1$s. Sırayı değiştirmek için basılı tut.</string>
+    <string name="motivation_detail_one">%1$s. Daha fazlasını eklersen sırayla çıkarlar.</string>
+    <string name="motivation_add">Video veya Resim Ekle</string>
+    <string name="motivation_adding">Ekleniyor…</string>
+    <string name="motivation_error">Bazıları eklenemedi. Dosya bozuk olabilir veya telefonda yer kalmamış olabilir.</string>
+    <string name="motivation_tip_title">Nereden video bulurum?</string>
+    <string name="motivation_tip">Telefonundaki her video olur; en güçlüsü kendi çektiğindir. Başka bir uygulamada beğendiğin video indirilebiliyorsa telefonuna indir, buradan ekle.</string>
+    <string name="motivation_kind_video">Video</string>
+    <string name="motivation_kind_image">Resim</string>
+    <string name="motivation_kind_voice">Ses Kaydı</string>
+    <string name="motivation_voice">%1$d. Ses Kaydı</string>
+    <string name="motivation_video">%1$d. Video</string>
+    <string name="motivation_picture">%1$d. Resim</string>
+    <string name="motivation_image">Motivasyon resmin</string>
+    <string name="motivation_next">Sıradaki</string>
+    <string name="motivation_delete">%1$s: sil</string>
+    <string name="motivation_up">Yukarı taşı</string>
+    <string name="motivation_down">Aşağı taşı</string>
+
+    <!-- Haftalık plan -->
+    <string name="plan_empty">Saatini seç, Focus kendiliğinden başlasın.</string>
+    <string name="block_new">Saat Ekle</string>
+    <string name="block_edit">Saati Düzenle</string>
+    <string name="block_delete">Bu Saati Sil</string>
+    <string name="block_switch">%1$s %2$s: açık veya kapalı</string>
+    <string name="block_next_day">Ertesi gün biter</string>
+    <string name="block_start">Başlangıç</string>
+    <string name="block_end">Bitiş</string>
+    <string name="block_days">Hangi Günler?</string>
+    <plurals name="block_summary">
+        <item quantity="other">Toplam %1$s · %2$s · %3$d mola hakkı</item>
+    </plurals>
+    <string name="block_summary_none">Toplam %1$s · mola yok</string>
+    <string name="wheel_hour">%1$s saati</string>
+    <string name="wheel_minute">%1$s dakikası</string>
+    <string name="autostart_title">Telefon yeniden başlayınca da çalışsın</string>
+    <string name="autostart_detail">“Otomatik başlatma” iznini aç. Açmazsan telefon yeniden başladığında engelleme durur.</string>
+    <string name="autostart_missed_title">Telefonun Refire’ı Başlatmadı</string>
+    <string name="autostart_missed_detail">Yeniden başlatmadan sonra engelleme kapalı kaldı. Refire için “Otomatik başlatma” iznini aç.</string>
+    <string name="autostart_open">İzni Aç</string>
+    <string name="autostart_done">Açtım</string>
+
+    <!-- İzinler -->
+    <string name="permission_usage">Hangi Uygulamayı Açtığını Görelim</string>
+    <string name="permission_usage_detail">Adım 1 / 2. Refire, Instagram gibi bir uygulamayı açtığını ancak bu izinle anlar. Ekranında ne olduğunu göremez. İnternet izni olmadığı için hiçbir bilgiyi dışarı gönderemez.</string>
+    <string name="permission_overlay">Engel Ekranını Gösterelim</string>
+    <string name="permission_overlay_detail">Adım 2 / 2. Dikkatin dağıldığında motivasyon videon veya resmin bu izinle öne çıkar.</string>
+    <string name="permission_warning">Bu izni yalnızca sen açabilirsin. Listeden Refire’ı seç, izni aç ve geri dön. Telefonun bir uyarı gösterebilir; bu uyarı, aynı izni isteyen bütün uygulamalarda çıkar.</string>
+    <string name="permission_grant">İzin Sayfasını Aç</string>
+    <string name="permission_done">Hazırsın</string>
+    <string name="permission_done_detail">Refire artık seni koruyabilir.</string>
+    <string name="permission_continue">Devam Et</string>
+    <string name="blocked_title">Telefonun Engel Ekranını Durdurdu</string>
+    <string name="blocked_detail">Bazı telefonlarda bir izin daha gerekiyor. Açılan sayfada “Arka planda çalışırken açılır pencere göster” iznini aç.</string>
+
+    <!-- Kilit -->
+    <string name="lock_title">Emin misin?</string>
+    <string name="lock_message">Şu an Focus modundasın. Önce dur ve bak, sonra karar ver.</string>
+    <string name="lock_keep">Focus’a Devam</string>
+    <string name="lock_wait">Karar vermene kalan: %1$d:%2$02d</string>
+    <string name="lock_break">Eminim, devam et</string>
+
+    <!-- Bildirim -->
+    <string name="channel_name">Focus durumu</string>
+    <string name="notification_ready">Refire hazır</string>
+    <string name="notification_focus">Focus sürüyor 🔥</string>
+    <string name="notification_break">Moladasın ☕</string>
+    <string name="notification_next">Sıradaki Focus: %1$s %2$s</string>
+
+    <!-- Engel ekranı -->
+    <string name="block_message">Bu saati kendine ayırmıştın.</string>
+    <string name="break_over">Mola bitti. Kaldığın yerden devam.</string>
+    <string name="back_to_work">İşime Dönüyorum</string>
+    <string name="enter_wait">Yine de girmene kalan: %1$d:%2$02d</string>
+    <string name="enter_anyway">Yine de gir (%1$d dk)</string>
+
+    <!-- Arkadaş kilidi -->
+    <string name="friend_title">Arkadaş Kilidi</string>
+    <string name="friend_explain">Focus sırasında erken bitirmek, kuralı gevşetmek veya kapalı bir uygulamaya girmek için arkadaşının şifresi gerekir. Bekleme süresi yine işler; bittikten sonra şifre sorulur.</string>
+    <string name="friend_how">Telefonunu güvendiğin birine ver. O bir şifre belirlesin ve sana söylemesin.</string>
+    <string name="friend_code">Şifre (en az %1$d rakam)</string>
+    <string name="friend_code_again">Şifre tekrar</string>
+    <string name="friend_mismatch">İki şifre aynı değil.</string>
+    <string name="friend_turn_on">Kilidi Aç</string>
+    <string name="friend_on">Arkadaş kilidin açık</string>
+    <string name="friend_on_detail">Kapatmak için de arkadaşının şifresi gerekir.</string>
+    <string name="friend_turn_off">Kilidi Kapat</string>
+    <string name="friend_forgot">Arama ve mesaj gibi kapatmadığın uygulamalar her zaman çalışır. Şifre unutulursa tek yol, telefonun ayarlarından Refire’ın verilerini silmektir; o zaman planın ve motivasyonların da silinir.</string>
+    <string name="friend_ask">Arkadaşının şifresi</string>
+    <string name="friend_wrong">Şifre yanlış.</string>
+    <string name="friend_retry">Tekrar denemek için %1$d sn</string>
+    <string name="friend_confirm">Onayla</string>
+    <string name="row_on">Açık</string>
+    <string name="row_off">Kapalı</string>
+
+    <!-- Seri -->
+    <string name="stat_streak">Seri</string>
+    <plurals name="days_count">
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <string name="streak_explain">Günde %1$d dk Focus serini büyütür. Kaçırdığın günü bir kibrit kurtarır. Her %2$d günde bir kibrit kazanırsın.</string>
+
+    <!-- Ses kaydı -->
+    <string name="voice_title">Sesini Kaydet</string>
+    <string name="voice_explain">Kendine bir şey söyle: neden çalışıyorsun, neyi hak ediyorsun. Dikkatin dağıldığında bu kaydı duyacaksın.</string>
+    <string name="voice_start">Kaydetmek için dokun</string>
+    <string name="voice_stop">Bitirmek için dokun</string>
+    <string name="voice_ready">Kaydın hazır</string>
+    <string name="voice_record">Kaydı başlat</string>
+    <string name="voice_end">Kaydı bitir</string>
+    <string name="voice_listen">Dinle</string>
+    <string name="voice_pause">Durdur</string>
+    <string name="voice_save">Listeye Ekle</string>
+    <string name="voice_again">Yeniden Kaydet</string>
+    <string name="voice_no_permission">Mikrofon izni olmadan kayıt yapılamaz. İzni telefonun ayarlarından da verebilirsin.</string>
+    <string name="voice_failed">Kayıt alınamadı. Biraz daha uzun konuşup tekrar dene.</string>
+    <string name="voice_limit">En fazla %1$d dakika</string>
+    <string name="voice_playing">Kendi sesin</string>
+
+    <!-- Hedef ve söz -->
+    <string name="goal_title">Hedefin ve Sözün</string>
+    <string name="goal_explain">Hedefin, kapalı bir uygulamayı açtığında karşına çıkar.</string>
+    <string name="goal_question">Hedefin Ne?</string>
+    <string name="goal_name">Örneğin: YKS, ilk işim, kitabım</string>
+    <string name="goal_pick_date">Tarih Seç (isteğe bağlı)</string>
+    <string name="goal_no_date">Tarihi kaldır</string>
+    <string name="goal_date_ok">Tamam</string>
+    <string name="goal_today">Büyük gün bugün</string>
+    <plurals name="goal_days_left">
+        <item quantity="other">%1$d gün kaldı</item>
+    </plurals>
+    <string name="goal_none">Henüz yazmadın</string>
+    <string name="goal_invite">Dikkatin dağıldığında hedefini ve kalan günü hatırlatalım.</string>
+    <string name="goal_write">Hedefimi Yaz</string>
+    <string name="goal_not_now">Şimdi değil</string>
+    <string name="promise_title">Kendine Söz</string>
+    <string name="promise_explain">Yalnızca Focus’u yarıda bırakmak istediğinde karşına çıkar.</string>
+    <string name="promise_label">Kendime söz veriyorum…</string>
+    <string name="promise_reminder">Kendine bir söz vermiştin:</string>
+    <string name="promise_quote">“%1$s”</string>
+
+    <!-- Focus sonu -->
+    <string name="channel_session">Focus sonucu</string>
+    <string name="session_done">Focus Tamamlandı</string>
+    <string name="session_early">Focus’u Erken Bitirdin</string>
+    <string name="session_notification">%1$d dakika Focus yaptın. Sonucunu gör.</string>
+    <string name="session_close">Tamam</string>
+    <string name="escapes_none">Kapalı uygulamaları açmayı hiç denemedin.</string>
+    <plurals name="escapes_all">
+        <item quantity="other">%1$d kez kaçmaya çalıştın, hepsinde dayandın.</item>
+    </plurals>
+    <plurals name="escapes_some">
+        <item quantity="other">%1$d kez kaçmaya çalıştın, %2$d kez dayandın.</item>
+    </plurals>
+    <plurals name="escapes_lost">
+        <item quantity="other">%1$d kez kaçmaya çalıştın. Bir dahakine dayanabilirsin.</item>
+    </plurals>
+    <string name="success_title">Başarı Videosu</string>
+    <string name="success_explain">Şu anki hissini kendine anlat. Bir sonraki kaçışında karşına bu video çıkar. En fazla %1$d saniye.</string>
+    <string name="success_record">Video Çek</string>
+    <string name="success_added">Eklendi. Bir sonraki kaçışında karşına bu video çıkacak.</string>
+    <string name="success_failed">Video alınamadı. Kameran çalışıyor mu ve telefonda yer var mı, bakıp tekrar dene.</string>
+    <string name="success_playing">Bunu başardığın gün çektin</string>
+
+    <!-- Haftalık karne ve seviyeler -->
+    <string name="report_title">Haftalık Karne</string>
+    <string name="report_this_week">Bu Hafta</string>
+    <string name="report_first">Geçen haftadan kayıt yok. Karşılaştırma gelecek hafta başlar.</string>
+    <string name="report_same">Geçen haftanın bu gününe kadarki haliyle aynısın.</string>
+    <string name="report_ahead">Geçen hafta bu güne kadar yaptığından %1$s fazla.</string>
+    <string name="report_behind">Geçen hafta bu güne kadar yaptığından %1$s az.</string>
+    <string name="report_day">%1$s: %2$s</string>
+    <string name="level_new">Yeni seviye: %1$s</string>
+    <string name="level_left">%1$s seviyesine %2$s kaldı</string>
+    <string-array name="levels">
+        <item>Kıvılcım</item>
+        <item>Köz</item>
+        <item>Alev</item>
+        <item>Yangın</item>
+        <item>Volkan</item>
+        <item>Güneş</item>
+    </string-array>
+
+    <!-- Kırpma -->
+    <string name="trim_title">Videoyu Kes</string>
+    <string name="trim_logo_title">Sondaki Logoyu Keselim mi?</string>
+    <string name="trim_slider">Videonun başı ve sonu</string>
+    <string name="trim_cut">Kes</string>
+    <string name="trim_keep">Böyle Kalsın</string>
+    <string name="trim_failed">Bu video kesilemedi. Olduğu gibi kullanabilirsin.</string>
+    <string name="motivation_kept">Eklediklerin Refire’ın içinde saklanır. Galerinden silsen de burada kalır.</string>
+
+    <!-- Ünlü sözler: "söz|yazar, eser". Her biri asıl eserde bulundu; yabancılar bizim çevirimiz. -->
+    <string name="quotes_title">Ateşleyen Sözler</string>
+    <string name="quotes_detail">Ana ekranda, engel ekranında ve Focus bitince</string>
+    <string-array name="quotes_home">
+        <item>Harlı ateş, içine atılan her şeyi alev ve ışık yapar.|Marcus Aurelius, Kendime Düşünceler</item>
+        <item>Hak bellediğin bir yola yalnız gideceksin.|Tevfik Fikret, Halûk’un Defteri</item>
+        <item>Başlayan, işin yarısını bitirmiştir. Cesaret et. Başla!|Horatius, Mektuplar</item>
+        <item>Dans eden bir yıldız doğurmak için insanın içinde kaos olmalı.|Nietzsche, Böyle Buyurdu Zerdüşt</item>
+        <item>Azmiyle, ümidiyle yaşar hep yaşayanlar.|Mehmet Âkif Ersoy, Safahat</item>
+        <item>Çabalamak, aramak, bulmak ve boyun eğmemek.|Tennyson, Ulysses</item>
+        <item>Hangi limana gideceğini bilmeyene hiçbir rüzgâr yaramaz.|Seneca, Ahlak Mektupları</item>
+        <item>Şüphelerimiz haindir; denemekten korkutup kazanacağımızı kaybettirir.|Shakespeare, Kısasa Kısas</item>
+        <item>Yalnızca uyanık olduğumuz gün doğar.|Thoreau, Walden</item>
+        <item>Okur olmak istiyorsan oku. Yazar olmak istiyorsan yaz.|Epiktetos, Söylevler</item>
+        <item>Rakipsiz kalan cesaret körelir.|Seneca, Tanrısal Öngörü</item>
+        <item>Coşku olmadan hiçbir büyük iş başarılmadı.|Emerson, Çemberler</item>
+        <item>Sana zor gelen şeyi insan için imkânsız sanma.|Marcus Aurelius, Kendime Düşünceler</item>
+    </string-array>
+    <string-array name="quotes_block">
+        <item>Ey elleri böğründe yatan, şaşkın adam, kalk!|Mehmet Âkif Ersoy, Safahat</item>
+        <item>Belaya boyun eğme; daha da cesur, üstüne yürü.|Vergilius, Aeneis</item>
+        <item>Zor olduğu için cesaret edemiyor değiliz; cesaret edemediğimiz için zor.|Seneca, Ahlak Mektupları</item>
+        <item>Savaş şimdi. Oyunlar başladı, artık erteleyemezsin.|Epiktetos, Enkheiridion</item>
+        <item>Hayvan gibi yaşayasınız diye yaratılmadınız.|Dante, İlahi Komedya</item>
+        <item>Biz erteledikçe hayat geçip gidiyor.|Seneca, Ahlak Mektupları</item>
+        <item>Kendinden en iyisini istemek için daha ne kadar bekleyeceksin?|Epiktetos, Enkheiridion</item>
+        <item>Her yerde olan, hiçbir yerde değildir.|Seneca, Ahlak Mektupları</item>
+        <item>Kuş tüyünde yatarak şana erişilmez.|Dante, İlahi Komedya</item>
+        <item>İyi insan nasıl olur diye konuşmayı bırak. Öyle biri ol.|Marcus Aurelius, Kendime Düşünceler</item>
+        <item>Zamanımız az değil; çoğunu ziyan ediyoruz.|Seneca, Yaşamın Kısalığı Üzerine</item>
+        <item>Başkasını yenen güçlüdür. Kendini yenen kudretlidir.|Laozi, Tao Te Ching</item>
+        <item>Hayatı seviyorsan zamanı saçıp savurma; hayat ondan yapılmıştır.|Benjamin Franklin, Zenginliğe Giden Yol</item>
+        <item>Tepeyi bitirmeye bir sepet toprak kala durursam, duran benim.|Konfüçyüs, Konuşmalar</item>
+        <item>Her şey başkasının; yalnızca zaman bizim.|Seneca, Ahlak Mektupları</item>
+    </string-array>
+    <string-array name="quotes_done">
+        <item>Altını ateş sınar, güçlü insanı zorluk.|Seneca, Tanrısal Öngörü</item>
+        <item>Yapabiliyorlar, çünkü yapabileceklerine inanıyorlar.|Vergilius, Aeneis</item>
+        <item>Başkasını yenen güçlüdür. Kendini yenen kudretlidir.|Laozi, Tao Te Ching</item>
+        <item>Büyük hiçbir şey birdenbire olmaz.|Epiktetos, Söylevler</item>
+        <item>Yolundaki engel, seni o yolda ilerletir.|Marcus Aurelius, Kendime Düşünceler</item>
+    </string-array>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="break_ready">Molayı hak ettin</string>
+    <string name="notification_focus_left">%1$s kaldı</string>
+    <string name="notification_break_left">%1$s kaldı</string>
+    <string name="trim_button">%1$s: kes</string>
+    <string name="trim_logo_found">Sonunda logo var</string>
+    <string name="level_current">Şu an buradasın</string>
+    <string name="level_done">Kazanıldı</string>
+    <string name="level_wait">%1$s kaldı</string>
+    <plurals name="streak_now">
+        <item quantity="other">Seri: %1$d gün</item>
+    </plurals>
+    <string name="tomorrow">Yarın</string>
+    <string name="plan_now">Şu an planındaki saattesin</string>
+    <string name="plan_next">Sıradaki: %1$s %2$s</string>
+    <string name="trim_length">%1$s sn</string>
+    <string name="extend_undo">%1$d saat eklendi · Geri Al</string>
+    <plurals name="matches">
+        <item quantity="other">%1$d kibrit</item>
+    </plurals>
+    <plurals name="streak_week">
+        <item quantity="other">Bu hafta %1$d gün tamam</item>
+    </plurals>
+    <string name="channel_streak">Seri hatırlatması</string>
+    <string name="streak_reminder">%1$d günlük serin bozulmasın 🔥</string>
+    <string name="streak_reminder_detail">Bugün %1$d dk yeter.</string>
+    <string name="channel_break">Mola sonu</string>
+    <string name="break_ending">Mola bitiyor · %1$d</string>
+    <string name="break_ended">Mola bitti</string>
+    <string name="break_ended_detail">Kaldığın yerden devam edelim 🔥</string>
+
+    <!-- Tanıtım turu -->
+    <string name="tour_start_title">Süreni seç, ateşi yak</string>
+    <string name="tour_start_text">Seçtiğin uygulamalar sen bitirene kadar kapanır. Çalıştıkça mola kazanırsın.</string>
+    <string name="tour_motivation_title">Seni ne ateşler?</string>
+    <string name="tour_motivation_text">Video, resim veya kendi sesini ekle. Kapalı bir uygulamayı açınca karşına o çıkar.</string>
+    <string name="tour_plan_title">Bir kez ayarla, unut</string>
+    <string name="tour_plan_text">Saatlerini seç, Focus kendiliğinden başlasın.</string>
+    <string name="tour_settings_title">Ayarlar burada</string>
+    <string name="tour_settings_text">Kapanacak uygulamalar, molalar, bekleme süresi ve hedefin.</string>
+    <string name="tour_skip">Atla</string>
+    <string name="tour_next">Sonraki</string>
+    <string name="tour_done">Hadi Başla</string>
+    <string name="tour_step">Adım %1$d / %2$d</string>
+    <string name="tour_replay">Tanıtımı Göster</string>
+    <string name="tour_replay_detail">Ne nerede, 20 saniyede</string>
+
+    <!-- Dil -->
+    <string name="language_title">Dil</string>
+    <string name="language_system">Telefonla aynı</string>
+    <string name="length_timer">Süreli</string>
+    <string name="length_unlimited">Süresiz</string>
+    <string name="length_date">Tarihe Kadar</string>
+    <string name="unlimited_title">Sen Durdurana Kadar</string>
+    <string name="unlimited_detail">Gece gündüz kapalı, mola yok. Karnene günde en çok %1$d saat yazılır.</string>
+    <string name="date_question">Ne Zamana Kadar?</string>
+    <string name="date_row">Açılacağı gün</string>
+    <string name="until_stop">Sen durdurana kadar sürer</string>
+    <string name="until_date">Açılacağı gün: %1$s</string>
+    <string name="make_unlimited">Süresiz Yap</string>
+    <string name="undo">Geri Al</string>
+</resources>
